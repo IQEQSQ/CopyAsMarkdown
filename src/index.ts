@@ -43,6 +43,8 @@ async function copyStdMD() {
         const text = await copyStdMarkdown(docID);
         await navigator.clipboard.writeText(text);
         await pushMsg("copied markdown!");
+    }else{
+        await pushMsg("copied markdown failed! 未找到当前文档！！");
     }
 }
 async function copyStdMarkdown(id) {
